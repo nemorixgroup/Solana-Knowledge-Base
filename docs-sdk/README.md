@@ -29,8 +29,8 @@ docs-sdk/
 | [Keypair import](https://github.com/nemorixgroup/Solana-Knowledge-Base/blob/main/docs-sdk/phase1/keypair-import/README.md) | Deterministic reconstruction from a seed (`fromSeed`) and Solana's 64-byte `secretKey` format | ✅ Done |
 | [Signing & verification](https://github.com/nemorixgroup/Solana-Knowledge-Base/blob/main/docs-sdk/phase1/signing-verification/README.md) | Message and transaction signing/verification | ✅ Done |
 | [BIP39 mnemonic support](https://github.com/nemorixgroup/Solana-Knowledge-Base/blob/main/docs-sdk/phase1/bip39-mnemonic/README.md) | Mnemonic phrase generation and keypair recovery from it | ✅ Done |
-| SLIP-0010 derivation | Hierarchical deterministic derivation from a mnemonic, path `m/44'/501'/0'/0'` | 🔄 Current |
-| Error handling | Consolidated exception types across keypair generation, import, signing, and derivation | ⏳ Pending |
+| [SLIP-0010 derivation](https://github.com/nemorixgroup/Solana-Knowledge-Base/blob/main/docs-sdk/phase1/slip10-derivation/README.md) | Hierarchical deterministic derivation from a mnemonic, path `m/44'/501'/0'/0'` | ✅ Done |
+| Error handling | Consolidated exception types across keypair generation, import, signing, and derivation | 🔄 Current |
 
 ## Phase 2 - Addresses & Encoding
 
